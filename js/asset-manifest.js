@@ -8,10 +8,10 @@
    Consumers: season-archive.js, fantasy.js.
    ============================================================ */
 window.HCCL_ASSETS = {
-    "generatedAt": "2026-11-15",
+    "generatedAt": "2026-11-24",
     "counts": {
-      "players": 54,
-      "teamLogos": 62,
+      "players": 55,
+      "teamLogos": 73,
       "seasonLogos": 7,
       "tournamentLogos": 13
     },
@@ -23,6 +23,7 @@ window.HCCL_ASSETS = {
       "chathuka lakshan": "assets-web/Players/Chathuka Lakshan.webp",
       "dilvan dissanayake": "assets-web/Players/Dilvan Dissanayake.webp",
       "dineth ranvidu": "assets-web/Players/Dineth Ranvidu.webp",
+      "harin jayathilake": "assets-web/Players/Harin Jayathilake.webp",
       "hasitha lakmal": "assets-web/Players/Hasitha Lakmal.webp",
       "isuka thisen": "assets-web/Players/Isuka Thisen.webp",
       "kalana thenuja": "assets-web/Players/Kalana Thenuja.webp",
@@ -111,6 +112,11 @@ window.HCCL_ASSETS = {
       "horizon hunters": "assets-web/Test Championship Logos/Horizon Hunters.webp",
       "london originals": "assets-web/Test Championship Logos/London Originals.webp",
       "the cartel": "assets-web/Test Championship Logos/The Cartel.webp",
+      "blasters": "assets-web/Anniversary Cup/BLASTERS.webp",
+      "challengers": "assets-web/Anniversary Cup/CHALLENGERS.webp",
+      "hc prime vi": "assets-web/Anniversary Cup/HC PRIME VI.webp",
+      "hc stars vi": "assets-web/Anniversary Cup/HC STARS VI.webp",
+      "warriors": "assets-web/Anniversary Cup/WARRIORS.webp",
       "dawn breakers": "assets-web/County Championship Logos/Dawn Breakers.webp",
       "dragonz legends": "assets-web/County Championship Logos/Dragonz Legends.webp",
       "hellfire warriors": "assets-web/County Championship Logos/Hellfire Warriors.webp",
@@ -133,7 +139,13 @@ window.HCCL_ASSETS = {
       "imperial vanguard": "assets-web/Freestyle Logos/Imperial Vanguard.webp",
       "living dinosours": "assets-web/Freestyle Logos/Living Dinosours.webp",
       "shadow hunters": "assets-web/Freestyle Logos/Shadow Hunters.webp",
-      "shadow warriors": "assets-web/Freestyle Logos/Shadow Warriors.webp"
+      "shadow warriors": "assets-web/Freestyle Logos/Shadow Warriors.webp",
+      "doomforge": "assets-web/T10 Bash/Doomforge.webp",
+      "knight raiders": "assets-web/T10 Bash/Knight Raiders.webp",
+      "legacy defenders": "assets-web/T10 Bash/Legacy Defenders.webp",
+      "lords united": "assets-web/T10 Bash/Lords United.webp",
+      "super fire titans": "assets-web/T10 Bash/Super Fire Titans.webp",
+      "thunder kings": "assets-web/T10 Bash/Thunder Kings.webp"
     },
     "teamLogoFolders": {
       "HCCL Team Logos": {
@@ -185,6 +197,13 @@ window.HCCL_ASSETS = {
         "london originals": "assets-web/Test Championship Logos/London Originals.webp",
         "the cartel": "assets-web/Test Championship Logos/The Cartel.webp"
       },
+      "Anniversary Cup": {
+        "blasters": "assets-web/Anniversary Cup/BLASTERS.webp",
+        "challengers": "assets-web/Anniversary Cup/CHALLENGERS.webp",
+        "hc prime vi": "assets-web/Anniversary Cup/HC PRIME VI.webp",
+        "hc stars vi": "assets-web/Anniversary Cup/HC STARS VI.webp",
+        "warriors": "assets-web/Anniversary Cup/WARRIORS.webp"
+      },
       "County Championship Logos": {
         "apex risers": "assets-web/County Championship Logos/Apex Risers.webp",
         "dawn breakers": "assets-web/County Championship Logos/Dawn Breakers.webp",
@@ -216,6 +235,14 @@ window.HCCL_ASSETS = {
         "living dinosours": "assets-web/Freestyle Logos/Living Dinosours.webp",
         "shadow hunters": "assets-web/Freestyle Logos/Shadow Hunters.webp",
         "shadow warriors": "assets-web/Freestyle Logos/Shadow Warriors.webp"
+      },
+      "T10 Bash": {
+        "doomforge": "assets-web/T10 Bash/Doomforge.webp",
+        "knight raiders": "assets-web/T10 Bash/Knight Raiders.webp",
+        "legacy defenders": "assets-web/T10 Bash/Legacy Defenders.webp",
+        "lords united": "assets-web/T10 Bash/Lords United.webp",
+        "super fire titans": "assets-web/T10 Bash/Super Fire Titans.webp",
+        "thunder kings": "assets-web/T10 Bash/Thunder Kings.webp"
       }
     },
     "seasonLogos": {
@@ -250,6 +277,7 @@ window.HCCL_ASSETS = {
       "assets/Players/Chathuka Lakshan.png": "assets-web/Players/Chathuka Lakshan.webp",
       "assets/Players/Dilvan Dissanayake.png": "assets-web/Players/Dilvan Dissanayake.webp",
       "assets/Players/Dineth Ranvidu.png": "assets-web/Players/Dineth Ranvidu.webp",
+      "assets/Players/Harin Jayathilake.png": "assets-web/Players/Harin Jayathilake.webp",
       "assets/Players/Hasitha Lakmal.png": "assets-web/Players/Hasitha Lakmal.webp",
       "assets/Players/Isuka Thisen.png": "assets-web/Players/Isuka Thisen.webp",
       "assets/Players/Kalana Thenuja.png": "assets-web/Players/Kalana Thenuja.webp",
@@ -336,6 +364,11 @@ window.HCCL_ASSETS = {
       "assets/Test Championship Logos/Horizon Hunters.jpeg": "assets-web/Test Championship Logos/Horizon Hunters.webp",
       "assets/Test Championship Logos/London Originals.jpeg": "assets-web/Test Championship Logos/London Originals.webp",
       "assets/Test Championship Logos/The Cartel.jpeg": "assets-web/Test Championship Logos/The Cartel.webp",
+      "assets/Anniversary Cup/BLASTERS.jpeg": "assets-web/Anniversary Cup/BLASTERS.webp",
+      "assets/Anniversary Cup/CHALLENGERS.jpeg": "assets-web/Anniversary Cup/CHALLENGERS.webp",
+      "assets/Anniversary Cup/HC PRIME VI.jpeg": "assets-web/Anniversary Cup/HC PRIME VI.webp",
+      "assets/Anniversary Cup/HC STARS VI.jpeg": "assets-web/Anniversary Cup/HC STARS VI.webp",
+      "assets/Anniversary Cup/WARRIORS.jpeg": "assets-web/Anniversary Cup/WARRIORS.webp",
       "assets/County Championship Logos/Dawn Breakers.jpg": "assets-web/County Championship Logos/Dawn Breakers.webp",
       "assets/County Championship Logos/Dragonz Legends.jpg": "assets-web/County Championship Logos/Dragonz Legends.webp",
       "assets/County Championship Logos/Hellfire Warriors.jpg": "assets-web/County Championship Logos/Hellfire Warriors.webp",
@@ -359,6 +392,12 @@ window.HCCL_ASSETS = {
       "assets/Freestyle Logos/Living Dinosours.jpg": "assets-web/Freestyle Logos/Living Dinosours.webp",
       "assets/Freestyle Logos/Shadow Hunters.png": "assets-web/Freestyle Logos/Shadow Hunters.webp",
       "assets/Freestyle Logos/Shadow Warriors.jpg": "assets-web/Freestyle Logos/Shadow Warriors.webp",
+      "assets/T10 Bash/Doomforge.jpeg": "assets-web/T10 Bash/Doomforge.webp",
+      "assets/T10 Bash/Knight Raiders.jpeg": "assets-web/T10 Bash/Knight Raiders.webp",
+      "assets/T10 Bash/Legacy Defenders.jpeg": "assets-web/T10 Bash/Legacy Defenders.webp",
+      "assets/T10 Bash/Lords United.jpeg": "assets-web/T10 Bash/Lords United.webp",
+      "assets/T10 Bash/Super Fire Titans.jpeg": "assets-web/T10 Bash/Super Fire Titans.webp",
+      "assets/T10 Bash/Thunder Kings.jpeg": "assets-web/T10 Bash/Thunder Kings.webp",
       "assets/County Championship Logos/Apex Risers.jpg": "assets-web/County Championship Logos/Apex Risers.webp",
       "assets/County Championship Logos/Majestic Maestros.jpg": "assets-web/County Championship Logos/Majestic Maestros.webp",
       "assets/County Championship Logos/Rising Falcons.jpg": "assets-web/County Championship Logos/Rising Falcons.webp",
