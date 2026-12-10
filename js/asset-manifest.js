@@ -73,7 +73,8 @@ window.HCCL_ASSETS = {
       "yathish leyon": "assets-web/Players/Yathish Leyon.webp",
       "kushan ranawaka": "assets-web/Players/Kushan Ranawaka.webp",
       "deneth gambheer": "assets-web/Players/Deneth Gambheer.webp",
-      "chamod": "assets-web/Players/Chamod.webp"
+      "chamod": "assets-web/Players/Chamod.webp",
+      "kavindu lakshan": "assets-web/Players/Kavindu Lakshan.webp"
     },
     "teamLogoIndex": {
       "aura dynasty": "assets-web/HCCL Team Logos/Aura Dynasty.webp",
@@ -333,6 +334,7 @@ window.HCCL_ASSETS = {
       "assets/Players/Deneth Gambheer.png": "assets-web/Players/Deneth Gambheer.webp",
       "assets/Players/Kushan Ranawaka.png": "assets-web/Players/Kushan Ranawaka.webp",
       "assets/Players/Chamod.png": "assets-web/Players/Chamod.webp",
+      "assets/Players/Kavindu Lakshan.png": "assets-web/Players/Kavindu Lakshan.webp",
       "assets/HCCL Team Logos/Aura Dynasty.jpeg": "assets-web/HCCL Team Logos/Aura Dynasty.webp",
       "assets/HCCL Team Logos/Aura Dynasty New.jpeg": "assets-web/HCCL Team Logos/Aura Dynasty New.webp",
       "assets/HCCL Team Logos/Aura Nemesis.jpeg": "assets-web/HCCL Team Logos/Aura Nemesis.webp",
