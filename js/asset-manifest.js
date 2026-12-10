@@ -70,10 +70,14 @@ window.HCCL_ASSETS = {
       "wenura sandeepa": "assets-web/Players/Wenura Sandeepa.webp",
       "yasantha ruwan": "assets-web/Players/Yasantha Ruwan.webp",
       "yasitha nawod": "assets-web/Players/Yasitha Nawod.webp",
-      "yathish leyon": "assets-web/Players/Yathish Leyon.webp"
+      "yathish leyon": "assets-web/Players/Yathish Leyon.webp",
+      "kushan ranawaka": "assets-web/Players/Kushan Ranawaka.webp",
+      "deneth gambheer": "assets-web/Players/Deneth Gambheer.webp",
+      "chamod": "assets-web/Players/Chamod.webp"
     },
     "teamLogoIndex": {
       "aura dynasty": "assets-web/HCCL Team Logos/Aura Dynasty.webp",
+      "aura dynasty new": "assets-web/HCCL Team Logos/Aura Dynasty New.webp",
       "aura nemesis": "assets-web/HCCL Team Logos/Aura Nemesis.webp",
       "invincible lords": "assets-web/HCCL Team Logos/Invincible Lords.webp",
       "matrix": "assets-web/HCCL Team Logos/Matrix.webp",
@@ -150,6 +154,7 @@ window.HCCL_ASSETS = {
     "teamLogoFolders": {
       "HCCL Team Logos": {
         "aura dynasty": "assets-web/HCCL Team Logos/Aura Dynasty.webp",
+        "aura dynasty new": "assets-web/HCCL Team Logos/Aura Dynasty New.webp",
         "aura nemesis": "assets-web/HCCL Team Logos/Aura Nemesis.webp",
         "invincible lords": "assets-web/HCCL Team Logos/Invincible Lords.webp",
         "matrix": "assets-web/HCCL Team Logos/Matrix.webp",
@@ -325,7 +330,11 @@ window.HCCL_ASSETS = {
       "assets/Players/Yasantha Ruwan.png": "assets-web/Players/Yasantha Ruwan.webp",
       "assets/Players/Yasitha Nawod.png": "assets-web/Players/Yasitha Nawod.webp",
       "assets/Players/Yathish Leyon.png": "assets-web/Players/Yathish Leyon.webp",
+      "assets/Players/Deneth Gambheer.png": "assets-web/Players/Deneth Gambheer.webp",
+      "assets/Players/Kushan Ranawaka.png": "assets-web/Players/Kushan Ranawaka.webp",
+      "assets/Players/Chamod.png": "assets-web/Players/Chamod.webp",
       "assets/HCCL Team Logos/Aura Dynasty.jpeg": "assets-web/HCCL Team Logos/Aura Dynasty.webp",
+      "assets/HCCL Team Logos/Aura Dynasty New.jpeg": "assets-web/HCCL Team Logos/Aura Dynasty New.webp",
       "assets/HCCL Team Logos/Aura Nemesis.jpeg": "assets-web/HCCL Team Logos/Aura Nemesis.webp",
       "assets/HCCL Team Logos/Invincible Lords.jpeg": "assets-web/HCCL Team Logos/Invincible Lords.webp",
       "assets/HCCL Team Logos/Matrix.jpeg": "assets-web/HCCL Team Logos/Matrix.webp",
