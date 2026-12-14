@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin console | Stats &amp; Records | HC Community</title>
+  <meta name="theme-color" content="#0e1916">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23c24b5a'/%3E%3Cpath d='M11 4.5c3 7 3 16 0 23M21 4.5c-3 7-3 16 0 23' stroke='%23fff' stroke-width='1.4' fill='none' stroke-dasharray='2 2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/stats/css/fonts.css">
+  <link rel="stylesheet" href="/stats/css/styles.css">
+  <link rel="stylesheet" href="/stats/css/admin.css">
+  <script src="/stats/js/theme.js"></script>
+</head>
+<body>
+  <div id="gate" class="gate" hidden></div>
+  <div class="shell" id="shell" hidden>
+    <aside class="rail" aria-label="Admin navigation">
+      <a class="brand" href="/stats/">
+        <span class="brand-mark" aria-hidden="true"><img src="/assets-web/brand-logo.webp" alt=""></span>
+        <span><span class="brand-name">Admin console</span><span class="brand-sub" id="adminSite">Stats &amp; Records</span></span>
+      </a>
+      <nav class="nav" id="adminNav">
+        <a href="#import" data-tab="import"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m0 12-4-4m4 4 4-4"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Import data</a>
+        <a href="#history" data-tab="history"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>Import history</a>
+        <a href="#tournaments" data-tab="tournaments"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>Tournaments</a>
+        <a href="#players" data-tab="players"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Players</a>
+        <a href="#teams" data-tab="teams"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z"/></svg>Teams</a>
+        <a href="#images" data-tab="images"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg>Logos and photos</a>
+        <a href="#settings" data-tab="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg>Settings and backups</a>
+      </nav>
+      <div class="rail-foot">
+        <div class="live" id="adminVersion"></div>
+        <div class="live" id="adminUser"></div>
+        <div class="rail-actions">
+          <a class="btn btn-sm" href="/stats/">View dashboard</a>
+          <button class="btn btn-sm btn-ghost" id="logoutBtn" type="button">Sign out</button>
+        </div>
+        <a class="back-link" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Back to HC Community</a>
+      </div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+    <main class="main">
+      <div class="main-inner">
+        <div class="topbar"><button class="btn btn-icon menu-btn" id="menuBtn" type="button" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+        <div id="notice" aria-live="polite"></div>
+        <div id="panel" tabindex="-1"></div>
+      </div>
+    </main>
+  </div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="/firebase-config.js"></script>
+  <script src="/js/asset-manifest.js"></script>
+  <script src="/stats/js/media-manifest.js"></script>
+  <script src="/stats/js/engine.js"></script>
+  <script src="/stats/js/store.js"></script>
+  <script src="/stats/js/admin.js"></script>
+  <script type="module" src="/firebase-init.js"></script>
+</body>
+</html>

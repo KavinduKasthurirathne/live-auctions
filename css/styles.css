@@ -206,6 +206,7 @@ body.nav-open .tabs {
   cursor: pointer; white-space: nowrap;
   transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
 }
+a.tab { text-decoration: none; } /* the Stats link sits in the same row */
 .tab:hover { color: var(--text); background: var(--card); }
 .tab.active { color: var(--text); background: var(--accent-soft); }
 .tab.active .ico { color: var(--accent-2); }
@@ -260,6 +261,12 @@ html.nav-locked { overflow: hidden; }
   .tab { min-height: 40px; padding: 0 10px; gap: 6px; font-size: var(--fs-md); border-radius: var(--r-sm); }
 }
 @media (min-width: 1280px) { .tab { padding: 0 var(--s-4); gap: var(--s-2); } }
+/* Editors also see Setup + Members, so with the Stats link they have 8 tabs:
+   slightly tighter tabs keep the row from scrolling under the account box
+   (measured with a signed-in header at 1024 / 1280 / 1440). Viewers keep the
+   roomier spacing above. */
+@media (min-width: 1024px) { body.can-edit .tab { padding: 0 7px; } }
+@media (min-width: 1280px) { body.can-edit .tab { padding: 0 var(--s-3); } }
 
 /* ---- account box ---- */
 .auth-box { display: flex; align-items: center; justify-content: flex-end; min-height: 40px; flex: none; }

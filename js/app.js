@@ -2152,7 +2152,7 @@ function wireEvents() {
   // tabs
   $("#tabs").addEventListener("click", e => {
     const tab = e.target.closest(".tab");
-    if (!tab) return;
+    if (!tab || !tab.dataset.tab) return; // plain links (Stats) just navigate
     // Close FIRST: unlocking the page restores the scroll offset it was frozen
     // at, and switchTab's scroll-to-top has to be the one that wins.
     closeNav();

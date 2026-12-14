@@ -13,7 +13,7 @@ import {
 import {
   initializeFirestore, getFirestore, persistentLocalCache, persistentMultipleTabManager,
   doc, getDoc, setDoc, updateDoc, deleteDoc, deleteField, onSnapshot, serverTimestamp,
-  collection, getDocs, writeBatch, query, orderBy, limit, increment,
+  collection, getDocs, writeBatch, query, orderBy, limit, increment, runTransaction,
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import {
   getAnalytics, logEvent, setUserId, isSupported,
@@ -101,7 +101,8 @@ function gateLogoHtml() {
   // only logo guaranteed to be available before sign-in (the cloud logo isn't
   // readable yet, and a stale/broken #brandLogo background must not pre-empt it).
   // Swap assets/brand-logo.jpeg in the repo to rebrand for a new league.
-  return `<div class="auth-gate-logo" style="background-image:url('assets-web/brand-logo.webp');background-size:cover;background-position:center"></div>`;
+  // Root-absolute so the gate also works on pages in sub-folders (/stats/).
+  return `<div class="auth-gate-logo" style="background-image:url('/assets-web/brand-logo.webp');background-size:cover;background-position:center"></div>`;
 }
 function renderAuthGate() {
   const H = window.HCCL;
@@ -211,7 +212,7 @@ try {
 
     window.HCCL.configured = true;
     window.HCCL.db = db;
-    window.HCCL.fs = { doc, getDoc, setDoc, updateDoc, deleteDoc, deleteField, onSnapshot, serverTimestamp, collection, getDocs, writeBatch, query, orderBy, limit };
+    window.HCCL.fs = { doc, getDoc, setDoc, updateDoc, deleteDoc, deleteField, onSnapshot, serverTimestamp, collection, getDocs, writeBatch, query, orderBy, limit, runTransaction };
     window.HCCL.listMembers = async () => {
       const snap = await getDocs(collection(db, "users"));
       return snap.docs.map(d => ({ uid: d.id, ...d.data() }));
