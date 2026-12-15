@@ -273,7 +273,9 @@ window.HCCL_ASSETS = {
       "solo knockout cricket championship s2": "assets-web/Tournament Logos/Solo Knockout Cricket Championship S2.webp",
       "tag team championship s01": "assets-web/Tag Team Championship/Tag Team Championship S01.webp",
       "tag team championship s02": "assets-web/Tag Team Championship/Tag Team Championship S02.webp",
-      "tag team championship s03": "assets-web/Tag Team Championship/Tag Team Championship S03.webp"
+      "tag team championship s03": "assets-web/Tag Team Championship/Tag Team Championship S03.webp",
+      "hc county rebirth league": "assets-web/Tournament Logos/HC County Rebirth League.webp",
+      "hccl tri-series anniversary trophy": "assets-web/Tournament Logos/HCCL Tri-Series Anniversary Trophy.webp"
     },
     "webMap": {
       "assets/Players/Anupam Rivisara.png": "assets-web/Players/Anupam Rivisara.webp",
