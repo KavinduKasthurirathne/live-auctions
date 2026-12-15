@@ -23,6 +23,10 @@ window.STATS_MEDIA = {
       "tag-team-championship-s02": "stats/assets/tournaments/tag-team-championship-s02.webp",
       "tag-team-championship-s03": "stats/assets/tournaments/tag-team-championship-s03.webp"
     },
-    "teams": {},
+    "teams": {
+      "blasters-cc": "stats/assets/teams/blasters-cc.webp",
+      "challengers-cc": "stats/assets/teams/challengers-cc.webp",
+      "warriors-cc": "stats/assets/teams/warriors-cc.webp"
+    },
     "players": {}
   };
