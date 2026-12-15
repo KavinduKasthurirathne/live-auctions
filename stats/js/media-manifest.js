@@ -18,6 +18,7 @@ window.STATS_MEDIA = {
       "hc-mini-ipl-2026": "stats/assets/tournaments/hc-mini-ipl-2026.webp",
       "hc-solo-knockout-championship-s01": "stats/assets/tournaments/hc-solo-knockout-championship-s01.webp",
       "hc-solo-knockout-championship-s02": "stats/assets/tournaments/hc-solo-knockout-championship-s02.webp",
+      "hc-t10-bash-2026": "stats/assets/tournaments/hc-t10-bash-2026.webp",
       "hc-test-championship-s01-2026": "stats/assets/tournaments/hc-test-championship-s01-2026.webp",
       "tag-team-championship-s01": "stats/assets/tournaments/tag-team-championship-s01.webp",
       "tag-team-championship-s02": "stats/assets/tournaments/tag-team-championship-s02.webp",
