@@ -5,10 +5,12 @@
    stats/js/store.js (merged over the main site's js/asset-manifest.js).
    ============================================================ */
 window.STATS_MEDIA = {
-    "generatedAt": "2026-12-14",
+    "generatedAt": "2026-12-15",
     "tournaments": {
+      "anniversary-tri-series-2026": "stats/assets/tournaments/anniversary-tri-series-2026.webp",
       "hc-county-league-s02": "stats/assets/tournaments/hc-county-league-s02.webp",
       "hc-county-legends-league-s01": "stats/assets/tournaments/hc-county-legends-league-s01.webp",
+      "hc-county-rebirth-league-2026": "stats/assets/tournaments/hc-county-rebirth-league-2026.webp",
       "hc-county-rising-league-s01": "stats/assets/tournaments/hc-county-rising-league-s01.webp",
       "hc-elite-showdown-y01-2026": "stats/assets/tournaments/hc-elite-showdown-y01-2026.webp",
       "hc-fatal-4-2026": "stats/assets/tournaments/hc-fatal-4-2026.webp",
